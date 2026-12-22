@@ -90,7 +90,7 @@ An AI-powered customer support application that uses Google Gemini API and funct
 - Worked on Gemini-powered AI agent and function calling.
 - Integrated AI responses with Python functions.
 - Worked on SQLite database setup and operations.
-- Developed the FastAPI backend and chat API.
+- Developed the FastAPI backend.
 
 **Team:** 3 Members
 
