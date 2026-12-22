@@ -118,11 +118,11 @@ A document-based question-answering application that allows users to upload PDF 
 - Retrieve relevant document passages.
 - Generate contextual answers using Gemini.
 
-**My Contribution**
-- Developed the Streamlit user interface.
-- Implemented text chunking and embedding generation.
+My Contribution
+- Implemented text chunking for extracted PDF content.
+- Developed text embedding generation using Sentence Transformers.
 - Integrated FAISS for vector storage and similarity search.
-- Integrated Google Gemini API.
+- Integrated Google Gemini API with the RAG pipeline to generate context-aware answers.
 
 **Team:** 2 Members
 
