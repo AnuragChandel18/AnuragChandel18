@@ -189,10 +189,8 @@ An individual SQL data warehouse course project built using CRM and ERP datasets
 - Advanced Python and problem-solving.
 - FastAPI and backend application development.
 - REST API development and integration.
-- SQL and database management.
 - Generative AI and LLM applications.
 - Agentic AI and function calling.
-- Clean and maintainable code.
 
 ---
 
