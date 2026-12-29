@@ -25,7 +25,6 @@ I am a Computer Science Engineering graduate interested in Python development, b
 - 🗄️ Practicing database design using PostgreSQL, MySQL, and SQLite.
 - ☁️ Microsoft Azure Fundamentals certified (AZ-900).
 
-**Target Roles:** Python Developer · Software Engineer · Associate Software Engineer · AI/GenAI Developer (Fresher)
 
 ---
 
