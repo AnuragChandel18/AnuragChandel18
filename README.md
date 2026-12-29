@@ -158,6 +158,14 @@ An interactive expense tracking and analytics application built using Python and
 
 **Tech Stack:** Python · Streamlit · Pandas · OOP · CSV
 
+<div align="center">
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-00D4FF?style=for-the-badge&logo=streamlit)](https://expense-analytics-dashboard.streamlit.app/)
+[![GitHub](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/AnuragChandel18/pdf-rag-chatbot)
+
+</div>
+
+
 ---
 
 ### 🗄️ 4. PostgreSQL Data Warehouse
